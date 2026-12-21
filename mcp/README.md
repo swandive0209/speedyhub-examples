@@ -1,5 +1,7 @@
 # SpeedyHub MCP server: client configs
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-swandive0209-speedyhub-examples-a58c0a26/badge.svg)](https://www.tensorblock.co/mcp/servers/github-swandive0209-speedyhub-examples-a58c0a26)
+
 SpeedyHub runs a **hosted** MCP server (Streamable HTTP), so there is nothing to install.
 
 | | |
