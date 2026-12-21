@@ -1,0 +1,7 @@
+{
+  "name": "speedyhub-puppeteer",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node example.mjs" },
+  "dependencies": { "puppeteer": "^23.0.0" }
+}

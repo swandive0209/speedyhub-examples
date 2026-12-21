@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "speedyhub-proxy": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://speedyhub.io/api/mcp",
+        "--transport",
+        "http-only",
+        "--header",
+        "x-api-key:${SPEEDYHUB_API_KEY}"
+      ],
+      "env": { "SPEEDYHUB_API_KEY": "YOUR_SPEEDYHUB_API_KEY" }
+    }
+  }
+}

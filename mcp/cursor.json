@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "speedyhub-proxy": {
+      "url": "https://speedyhub.io/api/mcp",
+      "headers": { "x-api-key": "${env:SPEEDYHUB_API_KEY}" }
+    }
+  }
+}
